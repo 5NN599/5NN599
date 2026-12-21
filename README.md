@@ -1,21 +1,13 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:287D82&height=160&section=header&text=5NN599&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40](https://capsule-render.vercel.app/api?type=waving\&color=0:101827,100:287D82\&height=160\&section=header\&text=5NN599\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=40)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,40:123B50,100:00A6A6&height=200&section=header&text=5NN599&fontSize=75&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=RST%20%7C%20AMATEUR%20RADIO%20%7C%20DEVELOPMENT&descSize=13&descAlignY=65"/>
 
-### Developer · Amateur Radio Enthusiast
+<br>
 
-`RST 599 · DE 5NN599` 📡
+# `CQ CQ DE 5NN599`
 
-Interested in software, electronics and digital communication.
+**Software · Electronics · Amateur Radio**
 
-\<br>
+<sub>RST 599 ━━━━━━━━━━━━━━ SIGNAL RECEIVED</sub>
 
-\<img src="[https://img.shields.io/badge/Software-Development-287D82?style=flat-square](https://img.shields.io/badge/Software-Development-287D82?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Amateur_Radio-CW-287D82?style=flat-square](https://img.shields.io/badge/Amateur_Radio-CW-287D82?style=flat-square)"/>
-
-\<br>\<br>
-
-**599 DE 5NN599**
-
-\<sub>Build · Explore · Experiment\</sub>
-
-\</div>
+</div>
